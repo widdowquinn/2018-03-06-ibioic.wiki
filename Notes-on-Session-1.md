@@ -14,5 +14,7 @@
 - could speed up through discussion of less to get through to the more useful bits
 - reading each line from the document is slow; could skip most of this using the interactive sections as waypoints
 - the speaker should point out red stickies to helpers, rather than go into the audience
+- clear text search history if possible beforehand; avoids embarrassments ;)
+- I was overzealous clearing one of the code cells
 
 
