@@ -1,4 +1,7 @@
 - go straight into the interaction, rather than the historical introduction?
 - make sure bottom of Terminal is readable
 - at least one person installed all their tools to the local network drive on campus! We need to make sure we’re being explicit about installing *to the laptop* in the instructions.
-- typo in 01-jupyter.
+- typo in 01-jupyter.ipynb
+- when you have the text available on the secondary screen, no need to show it on the primary screen: focus on the interactive cells, there.
+- asking people to guess what an answer is when it’s in the documentation in front of them seems weird
+- 
