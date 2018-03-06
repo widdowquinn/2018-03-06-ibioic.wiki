@@ -18,6 +18,7 @@
 - I was overzealous clearing one of the code cells; apologies (LP)
 - digressions slow things down; too much on Artemis features?
 - typo in 03-parsing “eurkaryotes”
+- verbal discussion of CDS=True is potentially a digression; maybe mark up sections of text as ‘tips’ to skip during the lesson?
 - 
 
 
