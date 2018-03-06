@@ -15,6 +15,9 @@
 - reading each line from the document is slow; could skip most of this using the interactive sections as waypoints
 - the speaker should point out red stickies to helpers, rather than go into the audience
 - clear text search history if possible beforehand; avoids embarrassments ;)
-- I was overzealous clearing one of the code cells
+- I was overzealous clearing one of the code cells; apologies (LP)
+- digressions slow things down; too much on Artemis features?
+- typo in 03-parsing “eurkaryotes”
+- 
 
 
