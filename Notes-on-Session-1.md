@@ -1,1 +1,4 @@
 - go straight into the interaction, rather than the historical introduction?
+- make sure bottom of Terminal is readable
+- at least one person installed all their tools to the local network drive on campus! We need to make sure we’re being explicit about installing *to the laptop* in the instructions.
+- typo in 01-jupyter.
