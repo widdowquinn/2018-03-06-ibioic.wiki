@@ -11,5 +11,8 @@
 - introduce one concept at a time - when introducing principles of functions, digressing on to docstrings (which we don’t teach) breaks flow
 - string methods don’t get referred to again and could be dropped for time
 - mentioning object-orientation is another digression; we’re trying to teach basic concepts
+- could speed up through discussion of less to get through to the more useful bits
+- reading each line from the document is slow; could skip most of this using the interactive sections as waypoints
+- the speaker should point out red stickies to helpers, rather than go into the audience
 
 
