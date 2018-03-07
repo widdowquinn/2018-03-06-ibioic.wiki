@@ -1,0 +1,6 @@
+- comments in the JMol scripts to explain each step would be helpful
+- more explanation of what is the biological intent/reasoning behind each action could help
+- copy/paste of scripts slowed things down; can the scripts be saved as files and loaded into the script editor?
+- the z-ordering of JMol was annoying! It was very difficult to follow when flicking between the windows. This might be avoided with a higher resolution projector/more screen real-estate
+- it’s very much a point and click exercise; might it be good to include examples where we produce a f8nal figure for inclusion in a (fake) publication, including colouring and rotation of the structure
+- the black background looks out of date, maybe setting the background to white would make it look more ‘modern’ and ‘clean’?
