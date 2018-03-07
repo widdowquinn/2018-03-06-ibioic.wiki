@@ -5,4 +5,4 @@
 - it’s very much a point and click exercise; might it be good to include examples where we produce a f8nal figure for inclusion in a (fake) publication, including colouring and rotation of the structure
 - the black background in JMol looks out of date, maybe setting the background to white would make it look more ‘modern’ and ‘clean’?
 - JPred has a REST API, and it might be possible to demonstrate reproducibility with this in a notebook
-- SWISS-MODEL has an API through which models/structures can be obtained for UniProt entries: <https://swissmodel.expasy.org/docs/repository_help#smr_api>
+- SWISS-MODEL has an API through which models/structures can be obtained for UniProt entries: <https://swissmodel.expasy.org/docs/repository_help#smr_api> - possible to integrate with/refer back to UniProt lesson?
