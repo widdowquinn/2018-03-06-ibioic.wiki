@@ -27,3 +27,29 @@
 - demonstrated wide range of potential uses
 - amount of great useful material! thanks
 - I was amazed at what jupyter can do; learned about biological modules in Python
+
+
+# Day 2
+
+## Red Stickies
+
+- I know it would cost much time, but it would be great if you can explain more about the data structure used in our analysis
+- HELP! (maybe for green sticky?) (on reverse) Pace was fast, it was sometimes difficult to keep up with typing commands and listen to what the commands do.
+- nothing to suggest
+- maybe some more introduction for some who has basic knowledge and the reason why these things are available
+- protein modelling, especially de novo, was quite useless in terms of time spent and value that we get
+- during the morning session, at some point I lost a bit the plot on what we were doing or why (the reason behind each task)
+- provide links explaining different syntax to be reviewed before the notebook building exercise
+- I thought that the proteins section could have been shorter. As it was much easier to follow due to no typing of code whereas other sections were skipped/went quick so more time could be allocated here
+
+## Green Stickies
+
+- I liked going through the code step by step as I often find it difficult to identify the reason for particular parts of the code
+- the access to different websites and packages for the protein sequence
+- a good pace of work (not too fast)
+- working through creating notebook on Jupyter
+- very helpful, any time people needed help. Quite funny and easy going!
+- idea of having some pre-course homework to ensure familiarity with some of the programming language or programs was suggested - I think this would be a great idea
+- the step-by-step lipase investigation was quite amazing and informative
+- first part of the session was very useful. M6(?) set a goal at the start.
+
