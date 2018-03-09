@@ -1,0 +1,1 @@
+- Rather than just work through the notebook, present a clear plan of action (with critical and optional stages), and note when we've completed each step.
